@@ -72,3 +72,8 @@ docker compose down
   ```bash
   docker compose logs <service_name>
   ```
+
+  <img width="1177" height="601" alt="Screenshot 2026-11-27 140151" src="https://github.com/user-attachments/assets/3e27e959-ed1d-4777-9fc6-2daa0c1afb5f" />
+<img width="1919" height="1079" alt="Screenshot 2026-11-27 141512" src="https://github.com/user-attachments/assets/ba504bb1-924e-4755-ac24-6fe5424c8653" />
+<img width="1156" height="720" alt="Screenshot 2026-11-27 141302" src="https://github.com/user-attachments/assets/9f263876-b529-48ef-b19e-b3539c765f4e" />
+
